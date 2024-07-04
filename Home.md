@@ -17,6 +17,8 @@
 - tailwindcss for glass morphism
 - RTK query Api requests that fire on condition
 - Rapid api
+- Next.js
+- headless ui
 
 ### Outcomes:
 - Save history using local storage
